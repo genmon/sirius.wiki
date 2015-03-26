@@ -42,5 +42,4 @@ Here are the steps.
 
 13. If that all worked, all four lights on the Bridge will be solid and light, and there will be no light on Little Printer. You can then use the site to send your printer messages.
 
-14. Let me know (a) if this worked, and (b) if not, what happened!
-
+14. Let me know (a) if this worked, and (b) if not, what happened! Also let me know how to make this instructions better, because I don't have access to anything I can take screenshots with and so I'm doing this all by memory!
