@@ -4,7 +4,7 @@ The Bridge runs embedded software that automatically connects to bergcloud.com, 
 
 What we want is for other servers to control the Little Printers, and for the Bridge to be configurable to connect to these other servers. That way, lots of people can run their own control servers... you can use the one that I run, but maybe you can use the one that you run too, or one run by a friend. This project, "sirius", is about making a new, simplified control server.
 
-So the Bridge software needs to be updated to add this functionality. Once your Bridge software is updated, you can point it at the control server alpha.littleprinter.com.
+So the Bridge software needs to be updated to add this functionality. Once your Bridge software is updated, you can point it at your own installed version of the control server (or alpha.littleprinter.com which is a demo site, and runs occasionally).
 
 Unfortunately the procedure for updating the Bridge software is complicated. I think we can make the procedure simpler in the future, but it's always going to be risky, which is why I'm not rolling this out as an automatic update.
 
@@ -26,7 +26,7 @@ Here are the steps.
 
 6. Now turn your Little Printer off, re-assemble it, and plug it in. The light will come on. Press the black button, and you'll get a claim code.
 
-7. Now go to [the alpha site](http://alpha.littleprinter.com), sign in with Twitter, and attempt to claim your printer with the new claim code.
+7. Now go to [the alpha site](http://alpha.littleprinter.com), sign in with Twitter, and attempt to claim your printer with the new claim code. The alpha site is running sometimes... you can install this code on your own server as an alternative.
 
 8. Gulp.
 
