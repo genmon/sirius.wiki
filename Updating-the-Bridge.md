@@ -14,22 +14,24 @@ By following these steps, you will be controlling your Little Printer(s) using t
 
 Here are the steps.
 
-1. Find the Bridge that you want to update. Follow the steps [here](https://github.com/genmon/sirius/issues/8#issuecomment-120379449) to get the Bridge MAC address, and drop it into that thread -- I'll update the software (this is a manual process so it might take a few days)
+1. Find the Bridge that you want to update. Follow the steps [here](https://github.com/genmon/sirius/issues/8#issuecomment-120379449) to get the Bridge MAC address, and drop it into that thread -- I'll queue up the software update (this is a manual process so it might take a few days)
 
-2. Once the update is done, the instructions above will lead you to the configuration page of the Bridge... use the username "berg" and the password "hereandthere"
+2. When the software update processes, the lights will start to flash. If I've told you in the thread that the software update is ready, and the lights *aren't* yet flashing: Unplug the bridge, wait a few seconds, then plug it back in again and wait several minutes for the lights to do a little dance. Absolutely do not power off the bridge at this time! You will brick it.
 
-3. Paste this URL into the configuration box: http://alpha.littleprinter.com
+3. Once the update is done, the instructions above will lead you to the configuration page of the Bridge... use the username "berg" and the password "hereandthere"
 
-4. Press the button, wait, and see what happens! After a minute or so, the Bridge will have booted and most of its lights will be on. Refresh the configuration page, and make sure that the URL still says alpha(etc). It might be that the configuration didn't take if it couldn't find the control server. [Note: There are some bugs with this stage -- working on fixing them. MW]
+4. Paste this URL into the configuration box: http://alpha.littleprinter.com
 
-5. Reset your Little Printer, it needs to be plugged in and powered on to do this. Reset Little Printer by pulling off the metal front, taking out the paper, and using a paperclip to press the reset button through the tiny hole inside, right at the back. The reset button will click.
+5. Press the button, wait, and see what happens! After a minute or so, the Bridge will have booted and most of its lights will be on. Refresh the configuration page, and make sure that the URL still says alpha(etc). It might be that the configuration didn't take if it couldn't find the control server. [Note: There are some bugs with this stage -- working on fixing them. MW]
 
-6. Now turn your Little Printer off, re-assemble it, and plug it in. The light will come on. Press the black button, and you'll get a claim code.
+6. Reset your Little Printer, it needs to be plugged in and powered on to do this. Reset Little Printer by pulling off the metal front, taking out the paper, and using a paperclip to press the reset button through the tiny hole inside, right at the back. The reset button will click.
 
-7. Now go to [the alpha site](http://alpha.littleprinter.com), sign in with Twitter, and attempt to claim your printer with the new claim code. The alpha site is running sometimes... you can install this code on your own server as an alternative.
+7. Now turn your Little Printer off, re-assemble it, and plug it in. The light will come on. Press the black button, and you'll get a claim code.
 
-8. Gulp.
+8. Now go to [the alpha site](http://alpha.littleprinter.com), sign in with Twitter, and attempt to claim your printer with the new claim code. The alpha site is running sometimes... you can install this code on your own server as an alternative.
 
-9. If that all worked, all four lights on the Bridge will be solid and light, and there will be no light on Little Printer. You can then use the site to send your printer messages.
+9. Gulp.
 
-10. Let me know (a) if this worked, and (b) if not, what happened! Also let me know how to make this instructions better, because I don't have access to anything I can take screenshots with and so I'm doing this all by memory!
+10. If that all worked, all four lights on the Bridge will be solid and light, and there will be no light on Little Printer. You can then use the site to send your printer messages.
+
+11. Let me know (a) if this worked, and (b) if not, what happened! Also let me know how to make this instructions better, because I don't have access to anything I can take screenshots with and so I'm doing this all by memory!
